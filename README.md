@@ -3,7 +3,7 @@
 <h3 align="center">a 19-year-old entry-level programmer from Bulgaria who's deeply passionate about coding and languages. 🌱 I'm constantly experimenting and learning, so please be patient with me as I navigate through the vast world of programming. 🏳️‍⚧️ I'm transgender and strive to create a supportive and inclusive environment for everyone. Let's spread love and positivity! ❤️</h3>
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=shinniuwu&label=Profile%20views&color=0e75b6&style=flat" alt="shinniuwu" /> </p>
 
-- 🌱 I’m currently learning <strong>learning Web-Dev + many more</strong>
+ 🌱 I’m currently learning <strong>learning Web-Dev + many more</strong>
 
 
 
