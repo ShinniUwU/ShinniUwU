@@ -32,4 +32,4 @@ learning    modern Linux, in more depth
 
 ## ~/contact
 
-[dotfiles](https://github.com/ShinniUwU/dotfiles)
+[SOLEN](https://github.com/ShinniUwU/SOLEN)
